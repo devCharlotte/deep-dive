@@ -1,4 +1,4 @@
-# deepdive
+# deep-dive
 
 - 240519 DP
 - 240519 Kruskal, Prim, Floyd, Dijkstra
