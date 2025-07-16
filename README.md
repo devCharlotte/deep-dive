@@ -7,7 +7,7 @@
 - 240721 Graph (BFS/DFS)
 - 240722 Data Structures (Fundamentals of Data Structures in C)
 - 240722 Operating Systems (Operating Systems: Three Easy Pieces)
-- 240722 Database (Database System Concepts, 7th Edition)
+- 240722 Database (Database System Concepts)
 - 240811 Greedy
 - 240818 Recursion
 - 240825 Backtracking
